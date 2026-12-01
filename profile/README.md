@@ -19,8 +19,8 @@ Website: [la-maschinerie.de](https://la-maschinerie.de) · [Imprint](https://www
 Details, test records and a machine-readable list: **[la-maschinerie/katalog](https://github.com/la-maschinerie/katalog)**.
 
 ## How to check us
-- Every listing above links back to its folder in the catalog, and every folder links to its listing. Name, price and domain match everywhere.
-- `catalog.json` is the single source for names, prices and versions. Paid downloads carry a SHA-256 checksum.
+- Every folder in the catalog links to its listing. Name, price and domain match everywhere.
+- `catalog.json` is the single source for names, prices and versions. Files sold through our own checkout carry a SHA-256 checksum.
 - Found a problem? See [SECURITY.md](https://github.com/la-maschinerie/katalog/blob/main/SECURITY.md).
 
 ---
